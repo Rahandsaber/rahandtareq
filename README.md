@@ -17,8 +17,6 @@ I'm a Software Engineering student passionate about technology, programming, and
 
 **Programming:** Python (currently learning)
 
-**Computer Science:** Data Structures & Algorithms (currently studying)
-
 **Tools:** GitHub
 
 **Areas of Interest:** Artificial Intelligence, Web Development, Software Engineering.
@@ -26,7 +24,7 @@ I'm a Software Engineering student passionate about technology, programming, and
 ## 📚 Currently Learning
 
 - Python Programming
-- Data Structures & Algorithms
+- Algorithms
 - Artificial Intelligence Fundamentals
 - Web Development
 - Software Engineering Concepts
