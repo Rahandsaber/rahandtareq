@@ -40,6 +40,7 @@ I'm a Software Engineering student passionate about technology, programming, and
 
 - **LinkedIn:** (https://www.linkedin.com/in/rahand-saber-535a7144b/)
 - **Email:** Rahandsaber@outlook.com
+- **Phone:** +9647506969169
 
 ---
 
