@@ -1,39 +1,48 @@
-Welcome to my GitHub profile!
 
-I'm a Software Engineering student passionate about technology, programming, and building things that solve real-world problems. I'm constantly learning, improving my skills, and exploring new technologies.
+# Hi, I'm Rahand! 👋
 
-🚀 About Me
+### Software Engineering Student | Future Software Engineer
 
-🎓 Software Engineering student
+I'm a Software Engineering student passionate about technology, programming, and building solutions to real-world problems. I enjoy learning new technologies, improving my technical skills, and exploring how software works.
 
-💻 Interested in Software Development and Computer Science
+## 🚀 About Me
 
-🌱 Currently improving my programming and problem-solving skills
+- 🎓 First-year Software Engineering student at Salahaddin University-Erbil.
+- 💻 Interested in Software Development and Computer Science.
+- 🌱 Continuously developing my programming and problem-solving skills.
+- 🧠 Curious about technology and always willing to learn.
+- 🎯 My goal is to become a skilled software engineer and build meaningful projects.
 
-🧠 Learning something new every day
+## 🛠️ Skills & Technologies
 
-🎯 Goal: Become a skilled software engineer and build meaningful projects
+**Programming:** Python (currently learning)
 
-⚡ Always curious about how things work!
+**Computer Science:** Data Structures & Algorithms (currently studying)
 
+**Tools:** GitHub
 
-📚 Currently Learning
+**Areas of Interest:** Artificial Intelligence, Web Development, Software Engineering.
 
-Data Structures & Algorithms
+## 📚 Currently Learning
 
-Python and Artificial Intelligence
+- Python Programming
+- Data Structures & Algorithms
+- Artificial Intelligence Fundamentals
+- Web Development
+- Software Engineering Concepts
 
-Software Engineering
+## 🎯 Goals
 
-Web Development
+- Strengthen my programming fundamentals.
+- Build practical projects and gain experience.
+- Improve my problem-solving abilities.
+- Explore new technologies and development tools.
 
+## 📫 Connect With Me
 
-📫 Connect With Me
+- **LinkedIn:** (https://www.linkedin.com/in/rahand-saber-535a7144b/)
+- **Email:** Rahandsaber@outlook.com
 
-www.linkedin.com/in/rahand-saber-535a7144b
+---
 
-07506969169
-
-s2603145@student.su.edu.krd
-
-
+⭐ *Always learning, always building, and always improving!*
